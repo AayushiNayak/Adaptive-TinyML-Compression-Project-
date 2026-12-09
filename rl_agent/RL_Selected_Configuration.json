@@ -1,0 +1,8 @@
+{
+    "selected_model": "MobileNetV3-Small",
+    "selected_pruning_rate": 20,
+    "selected_quantization": "FP16",
+    "selected_configuration": "prune_20_FP16",
+    "agent_files_found": [],
+    "agent_checkpoint_found": false
+}
