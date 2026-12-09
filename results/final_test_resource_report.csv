@@ -1,0 +1,2 @@
+model,test_samples,test_accuracy,test_macro_precision,test_macro_recall,test_macro_f1,model_size_mb,mean_latency_ms,median_latency_ms,p95_latency_ms,p99_latency_ms,largest_tensor_proxy_kb,sum_tensor_proxy_mb,current_process_rss_mb,peak_process_rss_mb
+prune_20_FP16,1839,0.8705818379554106,0.8621160112849837,0.8644804530810296,0.8623382484540519,1.8238525390625,1.6154653764715476,1.5601679988321848,2.063577500848623,2.5914220301820023,882.0,16.782026290893555,5791.69921875,5838.28125
