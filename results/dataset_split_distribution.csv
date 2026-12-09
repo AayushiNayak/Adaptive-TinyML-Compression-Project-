@@ -1,0 +1,11 @@
+Class,Train,Validation,Test
+battery,529,114,113
+biological,489,105,105
+cardboard,988,212,211
+clothes,1325,283,284
+glass,1215,260,261
+metal,651,139,140
+paper,935,201,200
+plastic,1118,239,240
+shoes,1014,218,217
+trash,317,68,68

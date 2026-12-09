@@ -1,0 +1,13 @@
+Achievement_No,Research_Achievement
+1,"Evaluated ResNet50, MobileNetV2 and NASNetMobile baseline architectures."
+2,Trained ResNet50 as the teacher model.
+3,"Implemented knowledge distillation with Custom DSCNN, MobileNetV3-Small and SqueezeNet 1.1 students."
+4,Selected MobileNetV3-Small as the student model.
+5,"Conducted global magnitude pruning at 0%, 10%, 20% and 30%."
+6,"Implemented FP32, FP16 and INT8 TFLite quantization."
+7,Evaluated 12 pruning-quantization configurations.
+8,"Performed multi-objective Pareto analysis using accuracy, Macro-F1, model size and latency."
+9,Developed a multi-objective configuration-selection policy. Verify the algorithm implementation before describing it as PPO.
+10,Reported a policy selection matching the oracle for the predefined validation objectives.
+11,Achieved 87.28% final test accuracy and 86.61% final test Macro-F1.
+12,"Completed inference latency, tensor memory, process memory and robustness profiling."
